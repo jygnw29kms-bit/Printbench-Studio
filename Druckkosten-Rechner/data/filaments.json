@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T23:58:39+00:00",
+  "updated": "2026-12-03T05:11:13+00:00",
   "sources": [
     {
       "name": "3D Filament Profiles",
@@ -35,8 +35,8 @@
         "PLA+": 10.99,
         "HS-PLA": 11.99,
         "PETG": 10.99,
-        "ABS": 12.99,
-        "ASA": 8.99,
+        "ABS": 13.19,
+        "ASA": 14.59,
         "TPU": 16.99
       }
     },
@@ -78,12 +78,12 @@
     {
       "name": "GEEETECH",
       "materials": {
-        "PLA": 7.56,
+        "PLA": 4.59,
         "PLA+": 10.99,
         "PETG": 7.25,
         "ABS": 8.04,
         "TPU": 9.99,
-        "ASA": 17.84
+        "ASA": 14.49
       }
     },
     {
@@ -92,7 +92,7 @@
         "PLA": 12.99,
         "PLA+": 13.99,
         "PETG": 12.99,
-        "ABS": 13.49,
+        "ABS": 13.59,
         "ASA": 18.99,
         "TPU": 12.99
       }
@@ -112,7 +112,7 @@
       "name": "Bambu Lab",
       "materials": {
         "PLA": 6.88,
-        "PETG": 8.69,
+        "PETG": 8.79,
         "ABS": 14.81,
         "ASA": 18.95,
         "TPU": 29.99,
@@ -166,7 +166,7 @@
         "PLA": 7.69,
         "PLA+": 14.99,
         "PETG": 7.69,
-        "ABS": 13.49,
+        "ABS": 13.19,
         "ASA": 19.99,
         "TPU": 21.8
       }
@@ -196,16 +196,9 @@
       "url": "https://spulenheld.de/deals/pla"
     },
     {
-      "brand": "JAYO",
-      "material": "PLA",
-      "eur_per_kg": 4.59,
-      "source": "Spulenheld",
-      "url": "https://spulenheld.de/deals/pla"
-    },
-    {
       "brand": "GEEETECH",
       "material": "PLA",
-      "eur_per_kg": 7.56,
+      "eur_per_kg": 4.59,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/pla"
     },
@@ -226,7 +219,7 @@
     {
       "brand": "Bambu Lab",
       "material": "PETG",
-      "eur_per_kg": 8.69,
+      "eur_per_kg": 8.79,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/petg"
     },
@@ -247,28 +240,21 @@
     {
       "brand": "KINGROON",
       "material": "ABS",
-      "eur_per_kg": 12.99,
-      "source": "Spulenheld",
-      "url": "https://spulenheld.de/deals/abs"
-    },
-    {
-      "brand": "Elegoo",
-      "material": "ABS",
-      "eur_per_kg": 12.99,
-      "source": "Spulenheld",
-      "url": "https://spulenheld.de/deals/abs"
-    },
-    {
-      "brand": "Anycubic",
-      "material": "ABS",
-      "eur_per_kg": 13.49,
+      "eur_per_kg": 13.19,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/abs"
     },
     {
       "brand": "Creality",
       "material": "ABS",
-      "eur_per_kg": 13.49,
+      "eur_per_kg": 13.19,
+      "source": "Spulenheld",
+      "url": "https://spulenheld.de/deals/abs"
+    },
+    {
+      "brand": "Anycubic",
+      "material": "ABS",
+      "eur_per_kg": 13.59,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/abs"
     },
@@ -276,6 +262,27 @@
       "brand": "SUNLU",
       "material": "ASA",
       "eur_per_kg": 12.0,
+      "source": "Spulenheld",
+      "url": "https://spulenheld.de/deals/asa"
+    },
+    {
+      "brand": "GEEETECH",
+      "material": "ASA",
+      "eur_per_kg": 14.49,
+      "source": "Spulenheld",
+      "url": "https://spulenheld.de/deals/asa"
+    },
+    {
+      "brand": "KINGROON",
+      "material": "ASA",
+      "eur_per_kg": 14.59,
+      "source": "Spulenheld",
+      "url": "https://spulenheld.de/deals/asa"
+    },
+    {
+      "brand": "Bambu Lab",
+      "material": "ASA",
+      "eur_per_kg": 18.95,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/asa"
     },
