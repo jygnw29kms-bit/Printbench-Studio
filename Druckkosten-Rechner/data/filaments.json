@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T06:02:40+00:00",
+  "updated": "2026-12-05T14:28:18+00:00",
   "sources": [
     {
       "name": "3D Filament Profiles",
@@ -70,7 +70,7 @@
         "PLA": 16.99,
         "PLA+": 18.99,
         "PETG": 8.99,
-        "ABS": 24.95,
+        "ABS": 14.89,
         "ASA": 24.99,
         "TPU": 25.99
       }
@@ -105,7 +105,7 @@
         "PETG": 6.38,
         "ABS": 12.99,
         "ASA": 19.99,
-        "TPU": 16.59
+        "TPU": 15.99
       }
     },
     {
@@ -125,7 +125,7 @@
       "materials": {
         "PLA": 22.99,
         "PETG": 23.99,
-        "ABS": 21.69,
+        "ABS": 19.1,
         "ASA": 29.99,
         "TPU": 31.99,
         "PA": 39.99,
@@ -166,7 +166,7 @@
         "PLA": 7.69,
         "PLA+": 14.99,
         "PETG": 7.69,
-        "ABS": 13.29,
+        "ABS": 13.69,
         "ASA": 19.99,
         "TPU": 21.8
       }
@@ -252,16 +252,23 @@
       "url": "https://spulenheld.de/deals/abs"
     },
     {
-      "brand": "KINGROON",
+      "brand": "Creality",
       "material": "ABS",
-      "eur_per_kg": 13.19,
+      "eur_per_kg": 13.69,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/abs"
     },
     {
-      "brand": "Creality",
+      "brand": "eSUN",
       "material": "ABS",
-      "eur_per_kg": 13.29,
+      "eur_per_kg": 14.89,
+      "source": "Spulenheld",
+      "url": "https://spulenheld.de/deals/abs"
+    },
+    {
+      "brand": "Polymaker",
+      "material": "ABS",
+      "eur_per_kg": 19.1,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/abs"
     },
@@ -269,13 +276,6 @@
       "brand": "SUNLU",
       "material": "ASA",
       "eur_per_kg": 12.0,
-      "source": "Spulenheld",
-      "url": "https://spulenheld.de/deals/asa"
-    },
-    {
-      "brand": "KINGROON",
-      "material": "ASA",
-      "eur_per_kg": 14.59,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/asa"
     },
@@ -303,7 +303,7 @@
     {
       "brand": "Elegoo",
       "material": "TPU",
-      "eur_per_kg": 16.59,
+      "eur_per_kg": 15.99,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/tpu"
     }
