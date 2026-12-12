@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:04:30+00:00",
+  "updated": "2026-12-12T20:51:28+00:00",
   "sources": [
     {
       "name": "3D Filament Profiles",
@@ -47,7 +47,7 @@
         "PLA+": 10.79,
         "HS-PLA": 11.99,
         "PETG": 4.59,
-        "ABS": 7.69,
+        "ABS": 8.04,
         "ASA": 12.0,
         "TPU": 9.99
       }
@@ -105,13 +105,13 @@
         "PETG": 6.38,
         "ABS": 12.99,
         "ASA": 12.0,
-        "TPU": 16.59
+        "TPU": 15.99
       }
     },
     {
       "name": "Bambu Lab",
       "materials": {
-        "PLA": 6.88,
+        "PLA": 7.59,
         "PETG": 9.19,
         "ABS": 14.81,
         "ASA": 18.95,
@@ -155,7 +155,7 @@
       "materials": {
         "PLA": 24.99,
         "PETG": 26.99,
-        "ASA": 31.99,
+        "ASA": 22.16,
         "TPU": 34.99,
         "PA": 39.99
       }
@@ -203,6 +203,13 @@
       "url": "https://spulenheld.de/deals/pla"
     },
     {
+      "brand": "Bambu Lab",
+      "material": "PLA",
+      "eur_per_kg": 7.59,
+      "source": "Spulenheld",
+      "url": "https://spulenheld.de/deals/pla"
+    },
+    {
       "brand": "Elegoo",
       "material": "PLA",
       "eur_per_kg": 8.0,
@@ -233,14 +240,7 @@
     {
       "brand": "SUNLU",
       "material": "ABS",
-      "eur_per_kg": 7.69,
-      "source": "Spulenheld",
-      "url": "https://spulenheld.de/deals/abs"
-    },
-    {
-      "brand": "JAYO",
-      "material": "ABS",
-      "eur_per_kg": 7.69,
+      "eur_per_kg": 8.04,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/abs"
     },
@@ -248,13 +248,6 @@
       "brand": "GEEETECH",
       "material": "ABS",
       "eur_per_kg": 8.04,
-      "source": "Spulenheld",
-      "url": "https://spulenheld.de/deals/abs"
-    },
-    {
-      "brand": "Creality",
-      "material": "ABS",
-      "eur_per_kg": 9.99,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/abs"
     },
@@ -280,6 +273,13 @@
       "url": "https://spulenheld.de/deals/asa"
     },
     {
+      "brand": "Fiberlogy",
+      "material": "ASA",
+      "eur_per_kg": 22.16,
+      "source": "Spulenheld",
+      "url": "https://spulenheld.de/deals/asa"
+    },
+    {
       "brand": "GEEETECH",
       "material": "TPU",
       "eur_per_kg": 9.99,
@@ -289,7 +289,7 @@
     {
       "brand": "Elegoo",
       "material": "TPU",
-      "eur_per_kg": 16.59,
+      "eur_per_kg": 15.99,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/tpu"
     }
