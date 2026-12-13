@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:51:28+00:00",
+  "updated": "2026-12-13T20:01:29+00:00",
   "sources": [
     {
       "name": "3D Filament Profiles",
@@ -61,7 +61,7 @@
         "PETG": 7.45,
         "ABS": 7.69,
         "ASA": 14.99,
-        "TPU": 15.54
+        "TPU": 9.99
       }
     },
     {
@@ -70,7 +70,7 @@
         "PLA": 16.99,
         "PLA+": 18.99,
         "PETG": 8.99,
-        "ABS": 13.19,
+        "ABS": 13.29,
         "ASA": 24.99,
         "TPU": 25.99
       }
@@ -105,7 +105,7 @@
         "PETG": 6.38,
         "ABS": 12.99,
         "ASA": 12.0,
-        "TPU": 15.99
+        "TPU": 16.59
       }
     },
     {
@@ -203,13 +203,6 @@
       "url": "https://spulenheld.de/deals/pla"
     },
     {
-      "brand": "Bambu Lab",
-      "material": "PLA",
-      "eur_per_kg": 7.59,
-      "source": "Spulenheld",
-      "url": "https://spulenheld.de/deals/pla"
-    },
-    {
       "brand": "Elegoo",
       "material": "PLA",
       "eur_per_kg": 8.0,
@@ -231,13 +224,6 @@
       "url": "https://spulenheld.de/deals/petg"
     },
     {
-      "brand": "Bambu Lab",
-      "material": "PETG",
-      "eur_per_kg": 9.19,
-      "source": "Spulenheld",
-      "url": "https://spulenheld.de/deals/petg"
-    },
-    {
       "brand": "SUNLU",
       "material": "ABS",
       "eur_per_kg": 8.04,
@@ -254,7 +240,7 @@
     {
       "brand": "eSUN",
       "material": "ABS",
-      "eur_per_kg": 13.19,
+      "eur_per_kg": 13.29,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/abs"
     },
@@ -280,6 +266,13 @@
       "url": "https://spulenheld.de/deals/asa"
     },
     {
+      "brand": "JAYO",
+      "material": "TPU",
+      "eur_per_kg": 9.99,
+      "source": "Spulenheld",
+      "url": "https://spulenheld.de/deals/tpu"
+    },
+    {
       "brand": "GEEETECH",
       "material": "TPU",
       "eur_per_kg": 9.99,
@@ -289,7 +282,7 @@
     {
       "brand": "Elegoo",
       "material": "TPU",
-      "eur_per_kg": 15.99,
+      "eur_per_kg": 16.59,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/tpu"
     }
