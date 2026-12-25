@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T12:35:24+00:00",
+  "updated": "2026-12-25T12:21:22+00:00",
   "sources": [
     {
       "name": "3D Filament Profiles",
@@ -100,10 +100,10 @@
     {
       "name": "Elegoo",
       "materials": {
-        "PLA": 8.0,
+        "PLA": 6.2,
         "PLA+": 12.99,
         "PETG": 9.04,
-        "ABS": 12.99,
+        "ABS": 9.99,
         "ASA": 12.0,
         "TPU": 16.59
       }
@@ -112,7 +112,7 @@
       "name": "Bambu Lab",
       "materials": {
         "PLA": 7.99,
-        "PETG": 9.79,
+        "PETG": 9.89,
         "ABS": 14.81,
         "ASA": 18.95,
         "TPU": 29.99,
@@ -203,6 +203,13 @@
       "url": "https://spulenheld.de/deals/pla"
     },
     {
+      "brand": "Elegoo",
+      "material": "PLA",
+      "eur_per_kg": 6.2,
+      "source": "Spulenheld",
+      "url": "https://spulenheld.de/deals/pla"
+    },
+    {
       "brand": "SUNLU",
       "material": "PETG",
       "eur_per_kg": 4.69,
@@ -219,7 +226,7 @@
     {
       "brand": "Bambu Lab",
       "material": "PETG",
-      "eur_per_kg": 9.79,
+      "eur_per_kg": 9.89,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/petg"
     },
@@ -234,6 +241,13 @@
       "brand": "GEEETECH",
       "material": "ABS",
       "eur_per_kg": 8.04,
+      "source": "Spulenheld",
+      "url": "https://spulenheld.de/deals/abs"
+    },
+    {
+      "brand": "Elegoo",
+      "material": "ABS",
+      "eur_per_kg": 9.99,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/abs"
     },
@@ -255,6 +269,13 @@
       "brand": "Elegoo",
       "material": "ASA",
       "eur_per_kg": 12.0,
+      "source": "Spulenheld",
+      "url": "https://spulenheld.de/deals/asa"
+    },
+    {
+      "brand": "Extrudr",
+      "material": "ASA",
+      "eur_per_kg": 18.67,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/asa"
     },
