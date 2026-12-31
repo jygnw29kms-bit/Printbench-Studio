@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T12:55:55+00:00",
+  "updated": "2026-12-31T13:14:12+00:00",
   "sources": [
     {
       "name": "3D Filament Profiles",
@@ -111,8 +111,8 @@
     {
       "name": "Bambu Lab",
       "materials": {
-        "PLA": 8.03,
-        "PETG": 9.89,
+        "PLA": 8.05,
+        "PETG": 9.99,
         "ABS": 14.81,
         "ASA": 18.95,
         "TPU": 29.99,
@@ -166,7 +166,7 @@
         "PLA": 7.69,
         "PLA+": 14.99,
         "PETG": 6.99,
-        "ABS": 13.99,
+        "ABS": 13.79,
         "ASA": 19.99,
         "TPU": 16.99
       }
@@ -205,7 +205,7 @@
     {
       "brand": "Bambu Lab",
       "material": "PLA",
-      "eur_per_kg": 8.03,
+      "eur_per_kg": 8.05,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/pla"
     },
@@ -224,9 +224,9 @@
       "url": "https://spulenheld.de/deals/petg"
     },
     {
-      "brand": "Elegoo",
+      "brand": "Bambu Lab",
       "material": "PETG",
-      "eur_per_kg": 9.0,
+      "eur_per_kg": 9.99,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/petg"
     },
@@ -247,7 +247,7 @@
     {
       "brand": "Creality",
       "material": "ABS",
-      "eur_per_kg": 13.99,
+      "eur_per_kg": 13.79,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/abs"
     },
