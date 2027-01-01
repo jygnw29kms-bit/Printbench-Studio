@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T13:14:12+00:00",
+  "updated": "2027-01-01T13:46:04+00:00",
   "sources": [
     {
       "name": "3D Filament Profiles",
@@ -59,7 +59,7 @@
         "PLA+": 9.49,
         "HS-PLA": 9.99,
         "PETG": 7.72,
-        "ABS": 8.29,
+        "ABS": 13.99,
         "ASA": 14.99,
         "TPU": 9.99
       }
@@ -100,9 +100,9 @@
     {
       "name": "Elegoo",
       "materials": {
-        "PLA": 6.2,
+        "PLA": 5.6,
         "PLA+": 12.99,
-        "PETG": 9.0,
+        "PETG": 8.49,
         "ABS": 11.99,
         "ASA": 12.0,
         "TPU": 16.59
@@ -111,7 +111,7 @@
     {
       "name": "Bambu Lab",
       "materials": {
-        "PLA": 8.05,
+        "PLA": 7.69,
         "PETG": 9.99,
         "ABS": 14.81,
         "ASA": 18.95,
@@ -166,7 +166,7 @@
         "PLA": 7.69,
         "PLA+": 14.99,
         "PETG": 6.99,
-        "ABS": 13.79,
+        "ABS": 11.89,
         "ASA": 19.99,
         "TPU": 16.99
       }
@@ -203,9 +203,16 @@
       "url": "https://spulenheld.de/deals/pla"
     },
     {
+      "brand": "Elegoo",
+      "material": "PLA",
+      "eur_per_kg": 5.6,
+      "source": "Spulenheld",
+      "url": "https://spulenheld.de/deals/pla"
+    },
+    {
       "brand": "Bambu Lab",
       "material": "PLA",
-      "eur_per_kg": 8.05,
+      "eur_per_kg": 7.69,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/pla"
     },
@@ -224,9 +231,9 @@
       "url": "https://spulenheld.de/deals/petg"
     },
     {
-      "brand": "Bambu Lab",
+      "brand": "Elegoo",
       "material": "PETG",
-      "eur_per_kg": 9.99,
+      "eur_per_kg": 8.49,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/petg"
     },
@@ -247,7 +254,14 @@
     {
       "brand": "Creality",
       "material": "ABS",
-      "eur_per_kg": 13.79,
+      "eur_per_kg": 11.89,
+      "source": "Spulenheld",
+      "url": "https://spulenheld.de/deals/abs"
+    },
+    {
+      "brand": "JAYO",
+      "material": "ABS",
+      "eur_per_kg": 13.99,
       "source": "Spulenheld",
       "url": "https://spulenheld.de/deals/abs"
     },
